@@ -173,7 +173,7 @@
       <div class="hero-vignette" aria-hidden="true"></div>
       <div class="hero-copy">
         <h1 class="brush">JAI GHOST<br>WORLD</h1>
-        <p>MUSIC. FILM. VISUALS. STORYTELLING.</p>
+        <p>MUSIC. FILM. GAMING. STORYTELLING.</p>
         <span class="red-rule"></span>
         <div class="hero-actions"><a class="outline-button" href="#double-feature-premiere" data-ghost-event="hero_watch_click" data-placement="hero">WATCH BOTH VIDEOS NOW <b>→</b></a><a class="hero-join-button" href="#join-the-world" data-ghost-event="signup_cta_click" data-placement="hero">JOIN THE WORLD →</a></div>
         <small>DARKER<br>DEEPER<br>REALER<br>A BIGGER STORY</small>
@@ -181,6 +181,70 @@
       </div>
       <div class="hero-side-note">ART<br>PEOPLE<br>PAIN<br>PURPOSE<br>JAI GHOST WORLD</div>
       <div class="hero-graffiti brush">MORE<br>THAN<br>MUSIC</div>
+    </section>
+
+    <!-- HELL OF PAIN — official development reveal -->
+    <section id="hell-of-pain-game" aria-labelledby="hell-of-pain-game-title">
+      <style>
+        #hell-of-pain-game{position:relative;isolation:isolate;overflow:hidden;scroll-margin-top:110px;color:#f8f2ec;background:#090707;border-block:1px solid #8d3222}
+        #hell-of-pain-game *{box-sizing:border-box}
+        #hell-of-pain-game .hop-stage{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(24px,5vw,80px);min-height:clamp(590px,78vh,860px);padding:clamp(50px,7vw,105px) clamp(24px,6vw,100px);max-width:1600px;margin:auto}
+        #hell-of-pain-game .hop-stage:before{content:"";position:absolute;z-index:-2;inset:0;background:radial-gradient(ellipse at 85% 65%,#a62c1c55,transparent 56%),linear-gradient(90deg,#080707 8%,#130a0ae8 40%,#160a08a8 100%);pointer-events:none}
+        #hell-of-pain-game .hop-stage:after{content:"";position:absolute;z-index:-1;inset:0;opacity:.22;background:repeating-linear-gradient(135deg,transparent 0 73px,#c151251c 74px,transparent 76px 150px);pointer-events:none}
+        #hell-of-pain-game .hop-copy{position:relative;z-index:1;text-align:left}
+        #hell-of-pain-game .hop-kicker,#hell-of-pain-game .hop-status,#hell-of-pain-game .hop-label{font:700 .72rem/1.6 "Space Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+        #hell-of-pain-game .hop-kicker{color:#e7c5b9;margin:0 0 15px}
+        #hell-of-pain-game .hop-status{display:inline-flex;align-items:center;gap:9px;color:#ffb49e;border:1px solid #994b37;background:#240d09;padding:7px 12px}
+        #hell-of-pain-game .hop-status:before{content:"";display:block;width:7px;height:7px;background:#ff683e;box-shadow:0 0 14px #ff4b20;border-radius:50%}
+        #hell-of-pain-game h2{font:400 clamp(5rem,10vw,10rem)/.79 "Bebas Neue","Arial Narrow",Impact,sans-serif;letter-spacing:.015em;margin:30px 0 20px;color:#fff3e7;text-shadow:0 5px 30px #d83d2660;overflow-wrap:normal}
+        #hell-of-pain-game h2 em{font-style:normal;color:#ff6746;display:block}
+        #hell-of-pain-game .hop-chapter{font:700 clamp(.72rem,1.35vw,1rem)/1.5 "Space Mono",monospace;letter-spacing:.13em;color:#e4b7a6;margin:0 0 24px}
+        #hell-of-pain-game .hop-hook{font:400 clamp(1.7rem,3.7vw,3.25rem)/1.04 "Bebas Neue",Impact,sans-serif;letter-spacing:.045em;margin:0 0 18px;color:#fff}
+        #hell-of-pain-game .hop-desc{font-size:clamp(.95rem,1.4vw,1.15rem);line-height:1.7;max-width:53ch;color:#ddd0cc;margin:0 0 24px}
+        #hell-of-pain-game .hop-cta{display:inline-flex;justify-content:center;align-items:center;min-height:54px;padding:16px 24px;background:#c52c1d;border:1px solid #ff8260;color:#fff;text-decoration:none;font:700 .78rem/1.4 "Space Mono",monospace;letter-spacing:.06em;box-shadow:0 0 30px #ff482e30}
+        #hell-of-pain-game .hop-cta:hover,#hell-of-pain-game .hop-cta:focus-visible{background:#e8412c;outline:2px solid #fff;outline-offset:4px}
+        #hell-of-pain-game .hop-note{color:#b8a7a2;font-size:.78rem;line-height:1.6;margin:12px 0 0}
+        #hell-of-pain-game .hop-art{position:relative;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:400px}
+        #hell-of-pain-game .hop-art:before{content:"";position:absolute;width:85%;aspect-ratio:1;border:1px solid #e4573670;border-radius:50%;box-shadow:0 0 50px #b52f244d,inset 0 0 35px #b52f2433;background:radial-gradient(circle,#41151022,transparent 70%);transform:translateY(-2%);z-index:-1}
+        #hell-of-pain-game .hop-emblem{width:min(80%,330px);height:auto;opacity:.68;mix-blend-mode:screen;filter:drop-shadow(0 0 28px #b32a22);display:block}
+        #hell-of-pain-game .hop-cover{width:100%;max-width:540px;height:auto;display:none;border:1px solid #9f4937;box-shadow:0 28px 70px #000c,0 0 40px #da392922}
+        #hell-of-pain-game .hop-art.has-cover .hop-cover{display:block}
+        #hell-of-pain-game .hop-art.has-cover .hop-emblem{display:none}
+        #hell-of-pain-game .hop-art.has-cover:before{opacity:.4}
+        #hell-of-pain-game .hop-features{border-top:1px solid #65332c;background:#0c0909;padding:clamp(24px,4vw,44px) clamp(24px,6vw,100px)}
+        #hell-of-pain-game .hop-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1400px;margin:16px auto 0;text-align:left}
+        #hell-of-pain-game .hop-feature{border-top:2px solid #bd4131;padding:13px 10px 0 0}
+        #hell-of-pain-game .hop-feature strong{display:block;color:#fff;font:400 clamp(1.25rem,2.3vw,2rem)/1.1 "Bebas Neue",Impact,sans-serif;letter-spacing:.06em;margin-bottom:5px}
+        #hell-of-pain-game .hop-feature p{font-size:.85rem;color:#c7b5b1;line-height:1.5;margin:0}
+        #hell-of-pain-game .hop-label{max-width:1400px;margin:0 auto;color:#ff9e83}
+        @media(max-width:800px){#hell-of-pain-game .hop-stage{grid-template-columns:1fr;min-height:0;padding-top:46px}#hell-of-pain-game .hop-art{min-height:270px}#hell-of-pain-game .hop-art:before{width:min(70%,340px)}#hell-of-pain-game .hop-emblem{width:min(60%,230px)}#hell-of-pain-game h2{font-size:clamp(4.7rem,15vw,8rem)}#hell-of-pain-game .hop-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+        @media(max-width:420px){#hell-of-pain-game .hop-stage{padding-inline:20px}#hell-of-pain-game .hop-cta{width:100%;text-align:center}}
+      </style>
+      <div class="hop-stage">
+        <div class="hop-copy">
+          <p class="hop-kicker">Jai Ghost World Presents &nbsp; // &nbsp; Official Game Reveal</p>
+          <span class="hop-status">Currently in development</span>
+          <h2 id="hell-of-pain-game-title">HELL OF <em>PAIN</em></h2>
+          <p class="hop-chapter">CHAPTER ONE &nbsp; / &nbsp; THE DESCENT</p>
+          <p class="hop-hook">HELL WANTS HIS SOUL.<br>GHOST WANTS HIS FREEDOM.</p>
+          <p class="hop-desc">A new original cinematic 3D action-horror game in development. Trapped in Hell, Jai Ghost must confront its nightmares, survive its monsters and fight his way back to Jai Ghost's World. Every choice has a price. Even freedom.</p>
+          <a class="hop-cta" href="#join-the-world" data-ghost-event="signup_cta_click" data-placement="hell_of_pain_game">JOIN THE WORLD FOR GAME UPDATES &nbsp; →</a>
+          <p class="hop-note">Planned release: free exclusively for JaiGhostWorld subscribers.<br>No release date announced.</p>
+        </div>
+        <div class="hop-art">
+          <img class="hop-emblem" src="assets/about-ghost-art-hq.jpg" alt="Jai Ghost World skull emblem" decoding="async" width="1088" height="1446" loading="lazy">
+          <img class="hop-cover" src="assets/hell-of-pain-game-cover-corrected.webp" alt="HELL OF PAIN: The Descent — promotional concept artwork" decoding="async" loading="lazy" onload="this.parentElement.classList.add('has-cover')" onerror="this.remove()">
+        </div>
+      </div>
+      <div class="hop-features">
+        <p class="hop-label">The vision &nbsp; // &nbsp; Planned gameplay features</p>
+        <div class="hop-feature-grid">
+          <div class="hop-feature"><strong>CONQUER THE NIGHTMARE</strong><p>Cinematic 3D action and psychological horror.</p></div>
+          <div class="hop-feature"><strong>FACE THE COLOSSAL</strong><p>Massive demonic bosses and supernatural combat.</p></div>
+          <div class="hop-feature"><strong>CHOOSE YOUR FATE</strong><p>Branching decisions, cutscenes and multiple endings.</p></div>
+          <div class="hop-feature"><strong>BRING 'EM HELL</strong><p>Original music and the guitar-to-greatsword vision.</p></div>
+        </div>
+      </div>
     </section>
 
     <!-- The official double feature premiered November 13, 2026; both films are available now. -->
@@ -257,24 +321,6 @@
           <a class="outline-button small" href="#visuals">WATCH VISUALS ▶</a>
         </div>
         <small><a href="#double-feature-premiere">NEW: WATCH BOTH OFFICIAL MUSIC VIDEOS · OUT NOW →</a></small>
-      </div>
-    </section>
-
-    <!-- HELL OF PAIN: game announcement; artwork appears when its asset is uploaded. -->
-    <section class="panel" id="hell-of-pain-game" aria-labelledby="hell-of-pain-game-title" style="background:radial-gradient(ellipse at 12% 40%,#30110d 0%,#10090a 48%,#08090d 100%);border-block:1px solid #6a3027;color:#f4eee9;padding:clamp(32px,5vw,76px) clamp(20px,5vw,72px);scroll-margin-top:100px">
-      <div style="display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,72px);align-items:center;max-width:1180px;margin-inline:auto">
-        <img src="assets/hell_of_pain_the_descent.png" alt="HELL OF PAIN: Chapter One — The Descent. Jai Ghost stands above a volcanic abyss with his guitar greatsword." width="1122" height="1402" decoding="async" loading="lazy" onload="this.style.display='block'" onerror="this.style.display='none'" style="display:none;flex:0 1 420px;width:min(100%,420px);height:auto;max-width:100%;border:1px solid #9e4232;border-radius:4px;box-shadow:0 20px 60px #0009">
-        <div style="flex:1 1 280px;min-width:0">
-          <p class="eyebrow" style="color:#ff927d;letter-spacing:.16em">JAI GHOST WORLD PRESENTS &nbsp;·&nbsp; GAME DEVELOPMENT</p>
-          <span style="display:inline-block;border:1px solid #b9634f;padding:6px 12px;font-size:.75rem;font-weight:bold;letter-spacing:.12em;color:#ffb9a6">CURRENTLY IN DEVELOPMENT</span>
-          <h2 id="hell-of-pain-game-title" style="font-size:clamp(2.6rem,6vw,5.4rem);line-height:.95;letter-spacing:-.035em;margin:22px 0 12px;color:#fff">HELL OF <em style="color:#f46a50">PAIN</em></h2>
-          <h3 style="font-size:clamp(1rem,2.2vw,1.5rem);letter-spacing:.12em;margin:0 0 22px">CHAPTER ONE: THE DESCENT</h3>
-          <p style="line-height:1.7;max-width:56ch">An original cinematic 3D action-horror game in development. Play as Jai Ghost, fighting to survive Hell and reach Jai Ghost's World to reclaim his freedom.</p>
-          <p style="line-height:1.7;max-width:56ch">Planned features include massive boss battles, supernatural combat, psychological nightmares, cinematic cutscenes, an original Jai Ghost soundtrack and choices that change your fate.</p>
-          <p style="color:#ffb29d;font-weight:bold;letter-spacing:.045em">EVERY CHOICE HAS A PRICE. EVEN FREEDOM.</p>
-          <p style="line-height:1.6">Planned release: free exclusively for JaiGhostWorld subscribers. No release date announced.</p>
-          <a class="solid-button" href="#join-the-world" data-ghost-event="signup_cta_click" data-placement="hell_of_pain_game">JOIN THE WORLD FOR UPDATES →</a>
-        </div>
       </div>
     </section>
 
